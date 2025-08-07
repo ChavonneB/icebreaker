@@ -82,15 +82,9 @@ GIF created with [ScreenToGif].
 2. Functional filtering: Client-side filtering of posts can be inefficient with large datasets; it may require changing input or shifting filtering to server-side queries for improved performance.
 3. Handling Async Data: Managing async data fetching lifecycle from Supabase (loading states, errors) while ensuring filtered results update correctly as posts or search queries change.
 4. Case-Insensitive and Partial Matching: Implementing natural search bar functionality with case-insensitive and partial string matching requires careful string handling.
-
-UI Feedback:
-Providing clear user feedback when no results match the search query or when data is loading.
-
-Routing and Query Preservation:
-Preserving the search query state across navigation or page reloads, if desired, to maintain user context.
-
-Security and Performance:
-For large datasets, client-side filtering may be slow or expose sensitive data; moving filtering to Supabase queries using ilike or full-text search enhances security and performance.
+5. UI Feedback: Providing clear user feedback when no results match the search query or when data is loading.
+6. Routing and Query Preservation: Preserving the search query state across navigation or page reloads, if desired, to maintain user context.
+7. Security and Performance: For assumed large datasets, the client-side filtering may be slow in loading or expose sensitive data; moving filtering to Supabase queries using ilike or full-text search enhances security and performance.
 
 ## License
 
