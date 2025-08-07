@@ -1,0 +1,55 @@
+.signup-page {
+  text-align: center;
+  padding: 2rem;
+}
+
+.header-title {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.header-subtitle {
+  font-size: 1.2rem;
+  color: gray;
+  margin-bottom: 1rem;
+}
+
+.auth-container {
+  max-width: 400px;
+  margin: 0 auto;
+  border: 1px solid lightgray;
+  padding: 2rem;
+  border-radius: 10px;
+}
+
+.auth-btns {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+}
+
+.auth-btns button {
+  width: 48%;
+  padding: 0.5rem;
+  cursor: pointer;
+}
+
+.form-container input {
+  display: block;
+  width: 100%;
+  margin-bottom: 1rem;
+  padding: 0.5rem;
+}
+
+.clk-btn {
+  width: 100%;
+  padding: 0.75rem;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.clk-btn:hover {
+  background-color: #0056b3;
+}

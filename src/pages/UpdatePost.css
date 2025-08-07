@@ -1,0 +1,137 @@
+input::placeholder,
+textarea::placeholder {
+  color: #94a3b8; /* slate-400 hue */
+}
+
+
+label {
+    font-size: 1rem;
+    font-weight: 600;
+    margin-bottom: 4px;
+    color: #0ea5e9;
+    display: block;
+}
+
+textarea {
+   min-height: 100px;
+   padding: 10px;
+   resize: vertical;
+   border-radius: 8px;
+   width: 100%;
+   border: 1px solid transparent;
+   font-size: 20px;
+   font-family: inherit;
+   color: #0ea5e9;
+}
+
+input,
+textarea {
+  background-color: #ffffff;   /* white background for contrast */
+  color: #0c4a6e;              /* black text for visibility */
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  font-size: 18px;
+  font-family: inherit;
+  border: 1px solid #bae6fd;
+  box-sizing: border-box;
+}
+
+.input-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  justify-content: center;
+  margin-top: 1rem;
+}
+
+.input-card {
+  background-color: #e0f2fe;
+  padding: 1rem;
+  border-radius: 12px;
+  flex: 1;
+  min-width: 200px;
+  max-width: 250px;
+  border:1px solid #bae6fd;
+}
+
+
+input[type=submit],
+.deleteButton {
+    width: 100%;
+    height: 50px;
+    cursor: pointer;
+    border-radius: 8px;
+    border: none;
+    font-size: 18px;
+    font-weight: 500;
+    font-family: inherit;
+    background-color: #3b82f6;
+    color:white;
+    cursor: pointer;
+    transition: all 0.25s;
+    margin-top: 20px; 
+  }
+
+  input[type=submit] {
+    border-color: #3b82f6;
+}
+
+input[type=submit]:hover {
+    border-color: #2563eb;
+}
+
+.deleteButton {
+    width: 100%;
+    height: 50px;
+    cursor: pointer;
+    border-radius: 8px;
+    border: none;
+    font-size: 20px;
+    font-weight: 500;
+    font-family: inherit;
+    background-color: #ef4444;
+    color:white;
+    cursor: pointer;
+    transition: border-color 0.25s;
+    margin-top: 20px;
+    margin-bottom: 50px; 
+    /* box-shadow: #d8d9e2; */
+     box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+} 
+
+.button-group {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 2rem;
+}   
+
+.form-container {
+   box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+   padding:2rem;
+   border-radius: 12px;
+   background-color: #f0f9ff;
+   display: block;
+}
+
+.button-group {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+@media (max-width: 600px) {
+  .input-grid {
+    flex-direction: column;
+    align-items: center;
+  }
+  .input-card {
+    width: 100%;
+    max-width: 400px;
+  }
+    .form-container {
+        padding: 1rem;
+    }
+}
