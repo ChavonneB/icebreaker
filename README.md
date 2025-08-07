@@ -63,10 +63,10 @@ The following **optional** features are implemented:
 
 The following **additional** features are implemented:
 
-[X]  Implemented user authentication with Supabase, including session persistence and protected routes to restrict content creation and editing to logged-in users only.
-[X]  Added responsive navigation bar with dynamic menu items based on user login state and integrated logout functionality.
-[X] Designed a live search bar with client-side filtering and real-time results updating across pages.
-[X] Enhanced UI feedback for loading states, empty search results, and error handling during data fetches.
+- [X] Implemented user authentication with Supabase, including session persistence and protected routes to restrict content creation and editing to logged-in users only.
+- [X]  Added responsive navigation bar with dynamic menu items based on user login state and integrated logout functionality.
+- [X]Designed a live search bar with client-side filtering and real-time results updating across pages.
+- [X] Enhanced UI feedback for loading states, empty search results, and error handling during data fetches.
 
 ## Video Walkthrough
 
